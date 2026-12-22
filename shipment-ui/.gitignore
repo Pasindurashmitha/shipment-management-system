@@ -1,0 +1,25 @@
+
+# Java / Spring Boot
+target/
+*.class
+*.log
+
+# Node / React
+shipment-ui/node_modules/
+shipment-ui/dist/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Local application configuration (may contain MongoDB credentials)
+/src/main/resources/application.properties
+
+# IDE files
+.idea/
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
